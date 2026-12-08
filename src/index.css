@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --canvas-light: #F6F5F0;
+    --canvas-dark: #090D0C;
+    --ink-dark: #0F1714;
+    --emerald-primary: #10B981;
+    --emerald-deep: #059669;
+    --gold-accent: #F59E0B;
+  }
+
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #F6F5F0;
+    color: #0F1714;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Neo-Brutalist Architectural Shadows & Borders */
+.neo-card {
+  border: 2px solid #0F1714;
+  box-shadow: 5px 5px 0px #0F1714;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.neo-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0px #0F1714;
+}
+
+.neo-card-lg {
+  border: 2px solid #0F1714;
+  box-shadow: 8px 8px 0px #0F1714;
+}
+
+.neo-btn {
+  border: 2px solid #0F1714;
+  box-shadow: 3px 3px 0px #0F1714;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.neo-btn:hover {
+  transform: translate(-1.5px, -1.5px);
+  box-shadow: 5px 5px 0px #0F1714;
+}
+
+.neo-btn:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px #0F1714;
+}
+
+/* Subtle halftone dot patterns */
+.bg-dot-matrix {
+  background-image: radial-gradient(rgba(15, 23, 20, 0.14) 1.5px, transparent 1.5px);
+  background-size: 16px 16px;
+}
+
+.bg-dot-matrix-light {
+  background-image: radial-gradient(rgba(167, 243, 208, 0.2) 1.5px, transparent 1.5px);
+  background-size: 16px 16px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #E8E6DF;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0F1714;
+  border-radius: 4px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
